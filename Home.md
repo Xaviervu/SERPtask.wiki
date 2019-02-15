@@ -12,9 +12,13 @@ flight and final price with this flight.
 Optional: Add filter by airline.
 Appearance:
 No design requirements, an example of the design is shown below.
+
 Data:
+
 List of flights from: [flights](https://api.myjson.com/bins/zqxvw)
+
 List of hotels can be obtained from: [hotels](https://api.myjson.com/bins/12q3ws)
+
 The list of airlines can be obtained from: [airlines](https://api.myjson.com/bins/8d024)
 
  
